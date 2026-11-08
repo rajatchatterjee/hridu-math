@@ -104,7 +104,9 @@ runs in any browser on phones and laptops.
   wrong choices are ±1–3. (The two-digit rule applies to pit stops only.) Gates move slowly (~6 s to read each
   sum), goals 8–12. A wrong cloud/ball does NOT cost a heart; stars come from
   first-time accuracy (≥80% → 3★, ≥60% → 2★), so guessing still only earns 1★.
-  Harder sums (carrying, missing numbers, two-step) live in the pit stops.
+  Harder sums (carrying, borrowing, two-step) live in the pit stops.
+- **No missing-number sums (Rajat's rule):** never `45 + ? = 72` or
+  `60 − ? = 25`; the unknown is always the answer at the end.
 - **No edge camping (he hid at the top of the screen):** in fly/dive/space/
   rescue the top (and bottom, except rescue) edges are hazards — lingering
   >0.45 s costs a heart and bounces him back; ~35% of obstacles spawn at his
@@ -117,13 +119,12 @@ runs in any browser on phones and laptops.
 - Math is ONLY two-digit addition and subtraction (both numbers 10–99,
   answers 10–99) — Rajat's rule. Bands by level: 1–2 no carrying/borrowing ·
   3–4 mixed + short story problems · 5–8 mostly carrying/borrowing · 9–16 +
-  missing-number (`45 + ? = 72`) and story forms · 17–28 + two-step sums
+  more story problems · 17–28 + two-step sums
   (`34 + 25 − 18`, every in-between result also 10–99).
 - **Column maths (Rajat's ask, `teachSteps` + `PitStop.drawColumn`):** every
-  pit-stop add/subtract (plain, story, missing-number) is shown stacked —
+  pit-stop add/subtract (plain, story) is shown stacked —
   tens under tens (blue), ones under ones (orange), a line, and the two
-  answer boxes under it (missing-number: boxes in the second row, total
-  under the line). Hoot then walks through the METHOD, one voiced step at a
+  answer boxes under it. Hoot then walks through the METHOD, one voiced step at a
   time, with the active column glowing: digits fly down from the written
   sum into the column → "start with the ones" → carry (a "1 ten" bubble hops
   over to the top of the tens) or borrow (tens digit crossed out and one
@@ -215,6 +216,8 @@ rejects as a downgrade.
   full!" gets fireworks, confetti and a fanfare.
 
 ## History
+- 2026-11-08: Removed missing-number sums (`45 + ? = 72`) from pit stops;
+  replaced with ordinary and story sums.
 - 2026-11-05: Edges made kinder in fly/space/dive/rescue levels (Rajat: Avalanche
   Flight too hard): thinner danger zone, soft push back out, a heart is lost only
   after lingering ~1.3 s (was 0.45 s); wind halved and fades near the edges so it

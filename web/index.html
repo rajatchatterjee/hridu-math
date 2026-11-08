@@ -1257,12 +1257,12 @@ function numOptions(ans, spread) {
   const arr = shuffle([...s]);
   return { options: arr.map(v => ({ text: String(v) })), ans: arr.indexOf(ans) };
 }
-// 0: no carrying · 1: mixed · 2: mostly carrying/borrowing · 3: + missing numbers · 4: + two-step sums
+// 0: no carrying · 1: mixed · 2: mostly carrying/borrowing · 3: + more story sums · 4: + two-step sums
 function band(level) { return level <= 2 ? 0 : level <= 4 ? 1 : level <= 8 ? 2 : level <= 16 ? 3 : 4; }
 
 // Math is always two-digit addition or subtraction (both numbers 10–99,
 // answers 10–99). Levels change HOW hard: no carrying/borrowing first, then
-// carrying and borrowing, then missing-number and story forms.
+// carrying and borrowing, story forms, then two-step sums. Never a missing number.
 function twoDigitAdd(b) {
   for (let k = 0; k < 200; k++) {
     const a = ri(10, 89), c = ri(10, 99 - a);
@@ -1311,8 +1311,9 @@ const TWO_STEP_STORIES = [
   t => t.op === '+-' ? `Zippy flew ${t.a} km, then ${t.c} km more, then came back ${t.d} km. How far from home?` : `Dolly had ${t.a} pearls. She gave away ${t.c}, then found ${t.d} more. How many now?`,
 ];
 function makeMath(b) {
-  const forms = [['add', 'sub'], ['add', 'sub', 'add', 'sub', 'storyAdd', 'storySub'], ['add', 'sub', 'missAdd', 'missSub', 'storyAdd', 'storySub'], ['add', 'sub', 'missAdd', 'missSub', 'storyAdd', 'storySub'],
-    ['add', 'sub', 'missAdd', 'missSub', 'storyAdd', 'storySub', 'two', 'two', 'twoStory']][Math.min(b, 4)];
+  // No missing-number sums (Rajat's rule): the unknown is always the answer.
+  const forms = [['add', 'sub'], ['add', 'sub', 'add', 'sub', 'storyAdd', 'storySub'], ['add', 'sub', 'add', 'sub', 'storyAdd', 'storySub'], ['add', 'sub', 'add', 'sub', 'storyAdd', 'storySub', 'storyAdd', 'storySub'],
+    ['add', 'sub', 'add', 'sub', 'storyAdd', 'storySub', 'two', 'two', 'twoStory']][Math.min(b, 4)];
   const f = pick(forms);
   let p, ans, hint, col = null;
   if (f === 'two' || f === 'twoStory') {
@@ -1322,17 +1323,15 @@ function makeMath(b) {
     const o = numOptions(ans, 10);
     return { cat: 'Math', prompt: p, options: o.options, ans: o.ans, value: ans, hint, typed: true };
   }
-  if (f === 'add' || f === 'missAdd' || f === 'storyAdd') {
+  if (f === 'add' || f === 'storyAdd') {
     const [a, c, carry] = twoDigitAdd(b), sum = a + c;
     const how = carry ? `Add the ones first. They make 10 or more, so carry 1 ten over to the tens!` : `Add the tens first, then add the ones.`;
     if (f === 'add') { p = `${a} + ${c} = ?`; ans = sum; hint = how; col = { op: '+', a, c, carry }; }
-    else if (f === 'missAdd') { p = `${a} + ? = ${sum}`; ans = c; hint = `Start at ${a} and count up to ${sum} — in tens first, then ones.`; col = { op: '+', a, total: sum, miss: true }; }
     else { p = pick(ADD_STORIES)(a, c); ans = sum; hint = `Write it as a sum: ${a} plus ${c}. ` + how; col = { op: '+', a, c, carry, story: true }; }
   } else {
     const [a, c, borrow] = twoDigitSub(b), diff = a - c;
     const how = borrow ? `The ones on top are smaller, so borrow 1 ten first, then take away.` : `Take away the tens first, then take away the ones.`;
     if (f === 'sub') { p = `${a} − ${c} = ?`; ans = diff; hint = how; col = { op: '-', a, c, borrow }; }
-    else if (f === 'missSub') { p = `${a} − ? = ${diff}`; ans = c; hint = `How much do you take away from ${a} to be left with ${diff}? Count down in tens, then ones.`; col = { op: '-', a, total: diff, miss: true }; }
     else { p = pick(SUB_STORIES)(a, c); ans = diff; hint = `Write it as a take-away: ${a} minus ${c}. ` + how; col = { op: '-', a, c, borrow, story: true }; }
   }
   const o = numOptions(ans, 10);
