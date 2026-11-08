@@ -201,6 +201,16 @@ rejects as a downgrade.
   sleeves) was drawn from a family photo shared in chat; the photo itself is
   intentionally NOT in the repo (public repo).
 
+## Pit stop look ("Brain Fuel" theme)
+- `drawPitBG`: space-station bay (indigo→violet gradient, nebula glows,
+  drifting twinkling stars, moving launch-pad grid). Intro: "BRAIN FUEL TIME!",
+  Hoot + Zippy, three mission cards (MATH, MATH, PUZZLE).
+- Header: "Mission N of 3" + `drawGauge` (Zippy's BRAIN FUEL tank, one cell
+  per solved task, never shows an answer) + bonus-star counter.
+- Correct: big bouncing word (GENIUS!/NAILED IT!…), "First try! +5 bonus
+  stars" chip, a fuel drop flies to the tank with `SFX.glug`. Number pad
+  keys have coloured rims. 'think' tune is a bit more upbeat (soft drums).
+
 ## Celebrations
 - `FX` (global confetti + firework particles, drawn over any scene in the frame
   loop) and `SFX.fanfare/cheer/ding/boom`.
@@ -216,6 +226,8 @@ rejects as a downgrade.
   full!" gets fireworks, confetti and a fanfare.
 
 ## History
+- 2026-11-08: Pit stop screen re-themed as an exciting "Brain Fuel" mission
+  (space bay, fuel tank gauge, big praise + fuel drop on correct answers).
 - 2026-11-08: Removed missing-number sums (`45 + ? = 72`) from pit stops;
   replaced with ordinary and story sums.
 - 2026-11-05: Edges made kinder in fly/space/dive/rescue levels (Rajat: Avalanche
