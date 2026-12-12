@@ -226,6 +226,12 @@ rejects as a downgrade.
   full!" gets fireworks, confetti and a fanfare.
 
 ## History
+- 2026-12-12: Dodge-flying levels made easier AND shorter (Rajat: Avalanche Flight
+  still too hard/long). `easy: true` on 7 Storm Flight, 9 Coral Dive, 16 Avalanche
+  Flight, 19 Rocket Launch, 22 Asteroid Alley, 28 Grand Finale: ~35–40% shorter
+  (~70–80 s), slower, fewer obstacles and more collectibles, softer wind, only 15%
+  of obstacles aimed at him (was 35%), 20% smaller hit circles, slower snowballs,
+  collect target 40% (was 45%).
 - 2026-11-08: Pit stop screen re-themed as an exciting "Brain Fuel" mission
   (space bay, fuel tank gauge, big praise + fuel drop on correct answers).
 - 2026-11-08: Removed missing-number sums (`45 + ? = 72`) from pit stops;

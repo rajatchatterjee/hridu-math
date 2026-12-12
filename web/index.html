@@ -1019,7 +1019,7 @@ const LEVELS = [
     blurb: 'Gallop with Kanta the camel', tip: '▲ jump cactus · hold ▼ to duck birds',
     intro: [{ who: 'kanta', text: "Hridu! You found me! The sand is hot and dusty birds keep swooping low. Jump the cactus and duck the birds!" }, { who: 'hridu', text: "We'll grab juicy mangoes too. Let's ride!" }],
     outro: [{ who: 'kanta', text: 'Phew, home at last! But look up — Grumble is rumbling angrier than ever!' }] },
-  { n: 7, name: 'Storm Flight', mode: 'fly', theme: 'storm', speed: 350, length: 38000, gap: [1.0, 1.6], obs: { ring: 3, star: 1, bird: 2, thunder: 2 }, wind: true,
+  { n: 7, name: 'Storm Flight', mode: 'fly', theme: 'storm', speed: 315, length: 24000, gap: [1.3, 2.0], obs: { ring: 3, star: 2, bird: 2, thunder: 1 }, wind: true, easy: true,
     blurb: 'Fly through Grumble’s storm', tip: 'Wind pushes Zippy! Fly against it',
     intro: [{ who: 'grumble', mood: 'angry', text: 'GRRR-UMBLE! Nobody gets past MY storm!' }, { who: 'hridu', text: 'Steady, Zippy! Push against the wind and dodge the thunder clouds!' }],
     outro: [{ who: 'grumble', mood: 'sad', text: 'Hmph! How did you fly through my storm?! ...Sniff.' }] },
@@ -1028,7 +1028,7 @@ const LEVELS = [
     intro: [{ who: 'grumble', mood: 'sad', text: 'Boo-hoo... I only blew everyone away because nobody ever plays with me.' }, { who: 'hridu', text: "Oh, Grumble! Help us bring the last six friends home — and you can be in the big zoo parade!" }],
     outro: [] },
   // ===================== CHAPTER 2 · OCEAN QUEST =====================
-  { n: 9, name: 'Coral Dive', mode: 'dive', theme: 'reef', speed: 320, length: 30000, gap: [1.0, 1.6], obs: { jelly: 3, puffer: 2, pearl: 3, ring: 2 },
+  { n: 9, name: 'Coral Dive', mode: 'dive', theme: 'reef', speed: 295, length: 20000, gap: [1.3, 2.0], obs: { jelly: 2, puffer: 1, pearl: 3, ring: 2 }, easy: true,
     blurb: 'Dive with Dolly the dolphin', tip: '▲ ▼ to swim · OK to zoom · dodge jellyfish',
     intro: [{ who: 'dolly', text: "Hi Hridu, I'm Dolly the dolphin! Hold on to my fin — we'll swim through the coral. Watch out for the stingy jellyfish!" }],
     mid: [{ who: 'hridu', text: 'Look, Dolly! A trail of golden sparkles in the water... Ziggy must have swum this way!' }, { who: 'dolly', text: 'Then let\'s follow it — faster!' }],
@@ -1064,7 +1064,7 @@ const LEVELS = [
     intro: [{ who: 'hridu', text: 'An ice cave! I need all the snow-keys to open the exit. And those snowman guards are watching...' }],
     mid: [{ who: 'hridu', text: 'Brrr! I can hear Ziggy giggling somewhere in this cave.' }],
     outro: [{ who: 'hridu', text: 'Out of the cave! Golden number 60 was frozen in the ice.' }] },
-  { n: 16, name: 'Avalanche Flight', mode: 'fly', theme: 'snow', speed: 380, length: 42000, gap: [0.85, 1.4], obs: { snowball: 3, eagle: 3, star: 2, ring: 2 }, wind: true,
+  { n: 16, name: 'Avalanche Flight', mode: 'fly', theme: 'snow', speed: 320, length: 25000, gap: [1.35, 2.1], obs: { snowball: 2, eagle: 2, star: 2, ring: 3 }, wind: true, easy: true,
     blurb: 'Dodge snowballs and eagles', tip: '▲ ▼ to fly · the wind pushes you!',
     intro: [{ who: 'zippy', text: 'Avalanche! Snow is flying everywhere. Dodge the snowballs and the mountain eagles!' }],
     mid: [{ who: 'zippy', text: 'Hold steady, captain! The wind up here is wild!' }],
@@ -1080,7 +1080,7 @@ const LEVELS = [
     mid: [{ who: 'hridu', text: 'Ziggy, why are you taking all the numbers?' }, { who: 'ziggy', mood: 'sad', text: '...Because nobody ever counts ME.' }],
     outro: [{ who: 'ziggy', mood: 'sneaky', text: 'Okay, okay, you got golden number 90. But my secret hideout is in SPACE!' }] },
   // ===================== CHAPTER 4 · SPACE ADVENTURE =====================
-  { n: 19, name: 'Rocket Launch', mode: 'space', theme: 'space', speed: 360, length: 38000, gap: [0.9, 1.5], obs: { asteroid: 4, fuel: 3, ring: 2 },
+  { n: 19, name: 'Rocket Launch', mode: 'space', theme: 'space', speed: 325, length: 24000, gap: [1.25, 1.9], obs: { asteroid: 3, fuel: 3, ring: 2 }, easy: true,
     blurb: 'Blast off with rocket Zippy', tip: '▲ ▼ to steer · OK to zoom · dodge asteroids',
     intro: [{ who: 'zippy', text: 'Three, two, one, BLAST OFF! Dodge the space rocks and grab the fuel stars!' }],
     mid: [{ who: 'hridu', text: 'Wow, look at Earth! It looks so tiny from up here.' }],
@@ -1095,7 +1095,7 @@ const LEVELS = [
     intro: [{ who: 'hoot', text: 'Hridu, catch only the number ball with the right answer to the sum. And watch out — the meteors give you a bump!' }],
     mid: [{ who: 'hoot', text: 'Brilliant catching! Keep your eyes on the sum.' }],
     outro: [{ who: 'hridu', text: 'We caught every right answer! Ziggy must be close now.' }] },
-  { n: 22, name: 'Asteroid Alley', mode: 'space', theme: 'space', speed: 420, length: 46000, gap: [0.6, 1.1], obs: { asteroid: 6, fuel: 2, ring: 1 },
+  { n: 22, name: 'Asteroid Alley', mode: 'space', theme: 'space', speed: 350, length: 27000, gap: [1.05, 1.6], obs: { asteroid: 4, fuel: 3, ring: 2 }, easy: true,
     blurb: 'The fastest rocks in space', tip: '▲ ▼ to steer · lots of asteroids!',
     intro: [{ who: 'zippy', text: 'Asteroid Alley! Lots of rocks, very fast. I trust you, captain!' }],
     mid: [{ who: 'grumble', mood: 'happy', text: "I'm sending you good-luck winds all the way from Earth!" }],
@@ -1126,7 +1126,7 @@ const LEVELS = [
     intro: [{ who: 'ziggy', mood: 'sneaky', text: 'Last test! My trickiest sums in the whole sky. Ready, Hridu?' }],
     mid: [{ who: 'ziggy', mood: 'happy', text: "You're amazing! How do you do that so fast?" }, { who: 'hridu', text: 'Practice! And Professor Hoot\'s pit stops!' }],
     outro: [{ who: 'ziggy', mood: 'sad', text: "You win... I'm sorry I took the numbers." }] },
-  { n: 28, name: 'Grand Finale', mode: 'fly', theme: 'storm', speed: 420, length: 52000, gap: [0.6, 1.1], obs: { ring: 2, star: 1, bird: 3, thunder: 3 }, wind: true,
+  { n: 28, name: 'Grand Finale', mode: 'fly', theme: 'storm', speed: 360, length: 30000, gap: [1.05, 1.6], obs: { ring: 3, star: 2, bird: 2, thunder: 2 }, wind: true, easy: true,
     blurb: 'Race home with everyone', tip: '▲ ▼ to fly · wind, thunder and birds!',
     intro: [{ who: 'hridu', text: 'Ziggy, why did you take the numbers?' }, { who: 'ziggy', mood: 'sad', text: 'Because I wanted friends to play number games with... but I was too shy to ask.' }, { who: 'hridu', text: 'Then fly home with us! You can play with us every day.' }],
     mid: [{ who: 'ziggy', mood: 'happy', text: "Let's race to the zoo together! Whoever gets there first counts the stars!" }],
@@ -1948,7 +1948,7 @@ function artifactNeed(L) {
   if (L.mode === 'run') return Math.max(6, Math.round(spawns * 0.65 * 2 * 0.55));
   const w = L.obs, tot = Object.values(w).reduce((a, b) => a + b, 0);
   const per = ((w.ring || 0) + ((w.star || 0) + (w.pearl || 0) + (w.fuel || 0)) * 3) / tot;
-  return Math.max(6, Math.round(spawns * per * 0.45));
+  return Math.max(6, Math.round(spawns * per * (L.easy ? 0.4 : 0.45)));
 }
 function artifactName(L) { return L.mode === 'run' ? ({ carrot: 'carrots', banana: 'bananas', mango: 'mangoes', star: 'stars' }[L.fruit] || 'treats') : L.mode === 'dive' ? 'pearls & rings' : L.mode === 'space' ? 'fuel stars & rings' : 'rings & stars'; }
 const vehicleOf = L => L.vehicle || (L.mode === 'dive' ? 'dolphin' : L.mode === 'space' ? 'rocket' : 'plane');
@@ -2091,7 +2091,7 @@ class Play {
     } else if (m === 'gates') {
       const ty = LANES[this.lane]; p.vy = (ty - p.y) * 7; p.y += p.vy * dt; p.tilt = clamp(p.vy / 1600, -0.28, 0.28);
     } else {
-      if (L.wind) { this.windT -= dt; if (this.windT <= 0) { this.windT = rand(2.5, 4.5); this.windTarget = pick([-110, -70, 0, 70, 110]); } this.wind += (this.windTarget - this.wind) * Math.min(1, dt * 1.5); }
+      if (L.wind) { this.windT -= dt; if (this.windT <= 0) { this.windT = rand(2.5, 4.5); this.windTarget = pick(L.easy ? [-60, -35, 0, 0, 35, 60] : [-110, -70, 0, 70, 110]); } this.wind += (this.windTarget - this.wind) * Math.min(1, dt * 1.5); }
       const target = ((held.down ? 1 : 0) - (held.up ? 1 : 0)) * 440;
       p.vy += (target - p.vy) * Math.min(1, dt * 9);
       // kid-friendly wind: gentle, and it fades out near the edges so it never pushes him into one
@@ -2132,7 +2132,8 @@ class Play {
         else r = { x: x - o.w / 2 + 8, y: GROUND - o.h + 8, w: o.w - 16, h: o.h - 8 };
         if (hb.x < r.x + r.w && hb.x + hb.w > r.x && hb.y < r.y + r.h && hb.y + hb.h > r.y) this.hit();
       } else {
-        const R = { thunder: 52, asteroid: (o.r || 30) * 0.82, jelly: 26, puffer: 30, snowball: 22 }[o.t] || 24;
+        let R = { thunder: 52, asteroid: (o.r || 30) * 0.82, jelly: 26, puffer: 30, snowball: 22 }[o.t] || 24;
+        if (L.easy) R *= 0.8;
         if (this.hitsCircles(x, this.objY(o), R)) this.hit();
       }
     }
@@ -2166,7 +2167,7 @@ class Play {
     }
     const lo = 160, hi = m === 'rescue' ? 500 : 560;
     // about a third of obstacles come right at the height he is flying
-    const aimY = (a, b) => Math.random() < 0.35 ? clamp(this.p.y + rand(-25, 25), a, b) : rand(a, b);
+    const aimY = (a, b) => Math.random() < (L.easy ? 0.15 : 0.35) ? clamp(this.p.y + rand(-25, 25), a, b) : rand(a, b);
     if (t === 'ring') this.objs.push({ t, wx: x, y: rand(lo + 30, hi - 20) });
     else if (t === 'star' || t === 'pearl' || t === 'fuel') { const y = rand(lo, hi), cnt = ri(2, 4); for (let i = 0; i < cnt; i++) this.objs.push({ t, wx: x + i * 70, y: clamp(y + Math.sin(i) * 30, lo, hi) }); }
     else if (t === 'bird' || t === 'gull' || t === 'eagle') this.objs.push({ t: 'bird', wx: x, y0: aimY(lo, hi), amp: L.n >= 4 ? rand(20, 60) : 0, ph: rand(0, 6), vx: rand(50, 130), bad: true, gull: t === 'gull', eagle: t === 'eagle' });
@@ -2174,7 +2175,7 @@ class Play {
     else if (t === 'jelly') this.objs.push({ t, wx: x, y0: aimY(lo + 20, hi - 20), amp: rand(30, 70), ph: rand(0, 6), bad: true });
     else if (t === 'puffer') this.objs.push({ t, wx: x, y: aimY(lo, hi), vx: rand(20, 70), bad: true });
     else if (t === 'asteroid') this.objs.push({ t, wx: x + 40, y: aimY(lo, hi), r: rand(26, 46), vx: rand(30, 150), vy: rand(-40, 40), rot: 0, vr: rand(-1.5, 1.5), seed: Math.random() * 10, bad: true });
-    else if (t === 'snowball') this.objs.push({ t, wx: x + 200, y: rand(40, 260), vx: rand(80, 160), vy: rand(70, 130), bad: true });
+    else if (t === 'snowball') this.objs.push({ t, wx: x + 200, y: rand(40, 260), vx: L.easy ? rand(50, 100) : rand(80, 160), vy: L.easy ? rand(50, 90) : rand(70, 130), bad: true });
     return 0;
   }
   spawnIsland() {
